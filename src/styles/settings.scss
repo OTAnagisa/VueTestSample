@@ -1,0 +1,14 @@
+/**
+ * src/styles/settings.scss
+ *
+ * Configures SASS variables and Vuetify overwrites
+ */
+
+@use 'vuetify/settings' with (
+  $color-pack: true,
+  $button-border-radius: 12px,
+  $card-border-radius: 18px,
+  $chip-border-radius: 12px,
+  $field-border-radius: 14px,
+  $container-padding-x: 24px
+);
